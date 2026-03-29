@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "titulo": "Silence",
+    "estudiante": "Daniela Pinzón",
+    "autor": "Shūsaku Endō",
+    "file": "/audios/Daniela Pinzon-Silence.mp3"
+  },
+  {
+    "id": 2,
+    "titulo": "La Vuelta al Mundo en 80 Días",
+    "estudiante": "Danna Karina Cardoso",
+    "autor": "Julio Verne",
+    "file": "/audios/Danna Karina Cardoso-la Vuelta al Mundo en 80 dias.mp3"
+  },
+  {
+    "id": 3,
+    "titulo": "La Ciencia de Hacerse Rico",
+    "estudiante": "Jean Carlos Burbano",
+    "autor": "Wallace D. Wattles",
+    "file": "/audios/Jean Carlos Burbano-La Ciencia de Hacerse Rico.mp3"
+  },
+  {
+    "id": 4,
+    "titulo": "Satanás",
+    "estudiante": "Juan Manuel Lozada Murcia",
+    "autor": "Mario Mendoza",
+    "file": "/audios/Juan Manuel Lozada Murcia-Satanas.mp3"
+  },
+  {
+    "id": 5,
+    "titulo": "El Perfume",
+    "estudiante": "Juan Pablo Caicedo",
+    "autor": "Patrick Süskind",
+    "file": "/audios/Juan Pablo Caicedo-El Perfume.mp3"
+  },
+  {
+    "id": 6,
+    "titulo": "El Principito",
+    "estudiante": "Laura Muñoz Moreno",
+    "autor": "Antoine de Saint-Exupéry",
+    "file": "/audios/Laura Muñoz Moreno-El Principito.mp3"
+  },
+  {
+    "id": 7,
+    "titulo": "Bulevar",
+    "estudiante": "Luisa Castro",
+    "autor": "Flor M. Salvador",
+    "file": "/audios/Luisa Castro-Boulevar.mp3"
+  },
+  {
+    "id": 8,
+    "titulo": "La Peste",
+    "estudiante": "Luisa Fernández Suare",
+    "autor": "Albert Camus",
+    "file": "/audios/Luisa Fernández Suare-La Peste.mp3"
+  },
+  {
+    "id": 9,
+    "titulo": "Antes de Diciembre",
+    "estudiante": "Luisa Herran Solano",
+    "autor": "Joana Marcús",
+    "file": "/audios/Luisa Herran Solano-Antes de Diciembre.mp3"
+  },
+  {
+    "id": 10,
+    "titulo": "Arsenio Lupin, Caballero Ladrón",
+    "estudiante": "Martin Estiven Cicery",
+    "autor": "Maurice Leblanc",
+    "file": "/audios/Martin Estiven Cicery-Arsenio Lupin Caballero Ladron.mp3"
+  },
+  {
+    "id": 11,
+    "titulo": "La Náusea",
+    "estudiante": "Melisa Guaca Rojas",
+    "autor": "Jean-Paul Sartre",
+    "file": "/audios/Melisa Guaca Rojas-La Nausea.mp3"
+  },
+  {
+    "id": 12,
+    "titulo": "El Principito",
+    "estudiante": "Oscar Parga",
+    "autor": "Antoine de Saint-Exupéry",
+    "file": "/audios/Oscar Parga-El Principito.mp3"
+  },
+  {
+    "id": 13,
+    "titulo": "Maleducada",
+    "estudiante": "Santiago Martínez",
+    "autor": "Antonio Ortiz",
+    "file": "/audios/Santiago Martinez-Maleducada.mp3"
+  },
+  {
+    "id": 14,
+    "titulo": "Como Agua Para Chocolate",
+    "estudiante": "Sebastian Rodriguez Hurtatiz",
+    "autor": "Laura Esquivel",
+    "file": "/audios/Sebastian Rodriguez Hurtatiz-Como Agua Para Chocolate.mp3"
+  },
+  {
+    "id": 15,
+    "titulo": "La Náusea",
+    "estudiante": "Stefany Meneses Perdomo",
+    "autor": "Jean-Paul Sartre",
+    "file": "/audios/Stefany Meneses Perdomo-La Náusea.mp3"
+  },
+  {
+    "id": 16,
+    "titulo": "Dr. Jekyll y Mr. Hyde",
+    "estudiante": "Xiomara Medina",
+    "autor": "Robert Louis Stevenson",
+    "file": "/audios/Xiomara Medina-Dr Jekill y Mr Hyde.mp3"
+  },
+  {
+    "id": 17,
+    "titulo": "Memorias de mis putas tristes",
+    "estudiante": "Yesica Camila Hernandez",
+    "autor": "Gabriel García Márquez",
+    "file": "/audios/Yesica Camila Hernandez-Memorias de mis putas tristes.mp3"
+  }
+]

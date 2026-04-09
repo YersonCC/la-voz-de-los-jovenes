@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { PlayCircle, Youtube } from "lucide-react"; // Opcional: iconografía para un look más pro
+import { PlayCircle, Youtube } from "lucide-react";
 
 const VideoSection = () => {
   const videos = [
@@ -40,7 +40,7 @@ const VideoSection = () => {
   const [current, setCurrent] = useState(videos[0]);
 
   return (
-    <section className="min-h-screen bg-slate-50 py-12 px-4 sm:px-6 lg:px-8">
+    <section className="min-h-screen bg-transparent py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto animate-fade-in-up">
         {/* Cabecera */}
         <div className="flex items-center gap-3 mb-8 border-b border-slate-200 pb-6">

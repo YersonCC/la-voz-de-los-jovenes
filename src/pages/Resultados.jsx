@@ -30,10 +30,10 @@ function Resultados() {
       {/* CAPA DE DEGRADADOS: Z-INDEX 0 */}
       <div className="fixed inset-0 z-0 pointer-events-none">
         {/* Orbe superior - Celeste */}
-        <div className="absolute top-[-10%] left-[-10%] w-[800px] h-[800px] rounded-full bg-cyan-100/60 blur-[120px]" />
+        <div className="absolute top-[-10%] left-[-10%] w-[800px] h-[800px] rounded-full bg-cyan-100/80 blur-[120px]" />
         
         {/* Orbe central - Violeta */}
-        <div className="absolute top-[20%] right-[-10%] w-[900px] h-[900px] rounded-full bg-violet-100/70 blur-[150px]" />
+        <div className="absolute top-[20%] right-[-10%] w-[900px] h-[900px] rounded-full bg-violet-100 blur-[150px]" />
         
         {/* Orbe inferior - Rosa */}
         <div className="absolute bottom-[-10%] left-[10%] w-[800px] h-[800px] rounded-full bg-rose-100/60 blur-[120px]" />

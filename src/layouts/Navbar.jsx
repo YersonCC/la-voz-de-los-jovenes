@@ -1,10 +1,11 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const closeButtonRef = useRef(null);
 
   const navLinks = [
     { to: "/", label: "Inicio" },
@@ -14,10 +15,35 @@ function Navbar() {
 
   const linkStyles = ({ isActive }) =>
     `relative font-primary font-semibold transition-colors duration-300 px-1 text-lg md:text-base
-    ${isActive ? "text-[#5A3900]" : "text-[#280F00]"}
+    ${isActive ? "text-[#5A3900]" : "text-[#280F00] hover:text-[#5A3900]"}
     md:after:content-[''] md:after:absolute md:after:left-0 md:after:-bottom-1
     md:after:h-0.5 md:after:bg-[#5A3900] md:after:transition-all md:after:duration-300
     ${isActive ? "md:after:w-full" : "md:after:w-0"}`;
+
+  // Cierre con Escape + bloqueo de scroll del body
+  useEffect(() => {
+    if (!isOpen) return;
+
+    document.body.style.overflow = "hidden";
+
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") setIsOpen(false);
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = "";
+    };
+  }, [isOpen]);
+
+  // Mover el foco al botón de cierre cuando el sidebar se abre
+  useEffect(() => {
+    if (isOpen && closeButtonRef.current) {
+      closeButtonRef.current.focus();
+    }
+  }, [isOpen]);
 
   return (
     <>
@@ -26,6 +52,9 @@ function Navbar() {
           {/* BOTÓN HAMBURGUESA (Móvil) */}
           <button
             onClick={() => setIsOpen(true)}
+            aria-label="Abrir menú de navegación"
+            aria-expanded={isOpen}
+            aria-controls="sidebar-nav"
             className="md:hidden text-[#280F00] p-1 hover:bg-[#D4B152] rounded-lg transition-colors"
           >
             <Menu size={28} />
@@ -56,12 +85,17 @@ function Navbar() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setIsOpen(false)}
+              aria-hidden="true"
               className="fixed inset-0 bg-black/40 backdrop-blur-sm z-[110] md:hidden"
             />
 
             {/* Panel del Sidebar */}
             <motion.div
-              initial={{ x: "-100%" }} // Sale desde la izquierda
+              id="sidebar-nav"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Menú de navegación"
+              initial={{ x: "-100%" }}
               animate={{ x: 0 }}
               exit={{ x: "-100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
@@ -73,7 +107,9 @@ function Navbar() {
                   NAVEGACIÓN
                 </span>
                 <button
+                  ref={closeButtonRef}
                   onClick={() => setIsOpen(false)}
+                  aria-label="Cerrar menú de navegación"
                   className="p-2 text-[#280F00] hover:bg-[#D4B152] rounded-full transition-colors"
                 >
                   <X size={24} />
@@ -81,18 +117,20 @@ function Navbar() {
               </div>
 
               {/* Links Verticales */}
-              <div className="flex flex-col gap-8">
-                {navLinks.map((link) => (
-                  <NavLink
-                    key={link.to}
-                    to={link.to}
-                    onClick={() => setIsOpen(false)}
-                    className={linkStyles}
-                  >
-                    {link.label}
-                  </NavLink>
-                ))}
-              </div>
+              <nav aria-label="Navegación principal">
+                <div className="flex flex-col gap-8">
+                  {navLinks.map((link) => (
+                    <NavLink
+                      key={link.to}
+                      to={link.to}
+                      onClick={() => setIsOpen(false)}
+                      className={linkStyles}
+                    >
+                      {link.label}
+                    </NavLink>
+                  ))}
+                </div>
+              </nav>
             </motion.div>
           </>
         )}
